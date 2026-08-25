@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Craving authentic chocolate? Order premium handcrafted chocolate from Chocoholic. 100% natural, healthy ingredients, & guaranteed 2-hour delivery in Delhi & India. Buy now for up to 50% off!">
+  <meta name="keywords" content="chocolate, dark chocolate, handcrafted chocolate, delhi chocolate delivery, best chocolate delhi, gourmet sweets">
+  
+  <title>Premium Handcrafted Chocolate Delivery Delhi | Chocoholic 2-Hr Delivery</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Schema Markup (LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Chocoholic Delhi",
+    "image": "images/hero-chocolate.jpg",
+    "telephone": "0938020387",
+    "priceRange": "$$ (₹500 - ₹5000)",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Connaught Place",
+      "addressLocality": "New Delhi",
+      "addressRegion": "Delhi",
+      "postalCode": "110001",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "28.6304",
+      "longitude": "77.2177"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "09:00",
+      "closes": "23:00"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container header-container">
+      <a href="#" class="logo">Choco<span>holic</span></a>
+      
+      <div class="header-contact">
+        <a href="tel:0938020387" class="phone-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          0938020387
+        </a>
+        <a href="#order-form-section" class="header-cta-btn">Buy Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      
+      <!-- Copy Block -->
+      <div class="hero-content">
+        <span class="hero-preheadline">Delhi’s Premier Handcrafted Chocolate — Made Fresh Daily</span>
+        
+        <h1>Craving Real <span>Chocolate</span>? Get Premium Handcrafted <span>Chocolate</span> Delivered to Your Door in 2 Hours!</h1>
+        
+        <p class="hero-subheadline">
+          Satisfy your sweet tooth with 100% organic, melt-in-your-mouth gourmet chocolate. Zero artificial preservatives. Perfect for kids, teenagers, and life's sweetest celebrations. Order now and get Delhi’s fastest chocolate delivery!
+        </p>
+        
+        <div class="hero-cta-wrapper">
+          <a href="#order-form-section" class="primary-cta">Satisfy My Cravings Now (Save 50%)</a>
+          
+          <div class="cta-urgency">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            <span>Offer ending in: </span>
+            <div class="countdown-timer-container">
+              <span class="timer-block" id="timer-m">14</span>
+              <span style="color: var(--color-accent-gold)">:</span>
+              <span class="timer-block" id="timer-s">59</span>
+            </div>
+            <span>mins!</span>
+          </div>
+        </div>
+        
+        <!-- Hero Social Proof -->
+        <div class="social-proof-hero">
+          <div class="hero-stars">★★★★★</div>
+          <p>“My kids devoured the dark chocolate options, and I loved that they are made with healthy, pure cocoa. The 2-hour delivery is real!” – Preeti S., Delhi</p>
+        </div>
+      </div>
+      
+      <!-- Lead Form Card -->
+      <div class="hero-image-container">
+        <div class="hero-image-bg"></div>
+        <div class="chocolate-card" id="order-form-section">
+          <h3 class="form-title">Order Fresh Chocolate</h3>
+          <p class="form-subtitle">Choose packages from ₹500 to ₹5,000. Delivered in 2 hours flat!</p>
+          
+          <form id="lead-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Phone Number (Delhi/NCR)</label>
+              <input type="tel" id="phone" placeholder="Enter your mobile number" pattern="[0-9]{10}" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="package">Choose Package</label>
+              <select id="package" required>
+                <option value="" disabled selected>Select chocolate package</option>
+                <option value="taster">Starter Taster Box (₹500 - ₹1,000)</option>
+                <option value="assortment">Gourmet Assorted Selection (₹1,000 - ₹2,500)</option>
+                <option value="hamper">Luxury Handcrafted Hampers (₹2,500 - ₹5,000)</option>
+                <option value="dark">Pure Dark Chocolate Special (₹800 - ₹2,000)</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="address">Delivery Address in Delhi</label>
+              <input type="text" id="address" placeholder="Enter your house/block and locality" required>
+            </div>
+            
+            <button type="submit" class="form-submit-btn">Satisfy My Cravings Now</button>
+          </form>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Trust Badges Bar -->
+  <div class="trust-badges-bar">
+    <div class="container trust-badges-container">
+      
+      <div class="badge-item">
+        <div class="badge-icon">⚡</div>
+        <div class="badge-text">
+          <h4>2-Hour Speed Promise</h4>
+          <p>Delivered fresh or it's free</p>
+        </div>
+      </div>
+      
+      <div class="badge-item">
+        <div class="badge-icon">🍃</div>
+        <div class="badge-text">
+          <h4>100% Pure Cocoa</h4>
+          <p>No chemicals or preservatives</p>
+        </div>
+      </div>
+      
+      <div class="badge-item">
+        <div class="badge-icon">🎖️</div>
+        <div class="badge-text">
+          <h4>FSSAI Registered</h4>
+          <p>Prepared under sterile conditions</p>
+        </div>
+      </div>
+      
+      <div class="badge-item">
+        <div class="badge-icon">📦</div>
+        <div class="badge-text">
+          <h4>Thermal Cold Packing</h4>
+          <p>Arrives solid, never melted</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- Problem Section -->
+  <section class="light-section" id="problem">
+    <div class="container">
+      <h2 class="dark-title">The Sad Truth About Store-Bought Chocolates</h2>
+      
+      <div class="problem-box">
+        <div class="problem-intro">
+          <p><strong>Most chocolate in the supermarket isn't really chocolate.</strong> It's mass-produced wax loaded with refined sugar, palm oil, and chemical binding agents designed to sit on a shelf for months.</p>
+          <p>By the time it reaches you, your kids, or your teenagers:</p>
+        </div>
+        
+        <div class="problem-grid">
+          <ul class="problem-list">
+            <li>It’s dry, chalky, stale, and stripped of natural cocoa flavor.</li>
+            <li>It's packed with chemical preservatives that leave a heavy artificial aftertaste.</li>
+            <li>It triggers instant sugar spikes followed by nasty energy crashes.</li>
+          </ul>
+          
+          <div class="consequences-card">
+            <h4>Why Settle For Stale Candy?</h4>
+            <p>Waiting days for online delivery means your sweet cravings are long gone before your box arrives. Reward your family with fresh, clean-ingredient chocolate instead of mass-manufactured junk.</p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Solution Section -->
+  <section id="solution">
+    <div class="container solution-grid">
+      
+      <div class="solution-text">
+        <span class="solution-badge">Our Unique Mechanism</span>
+        <h2>Introducing Chocoholic: Pure, Handcrafted Indulgence Delivered Fresh</h2>
+        <p>
+          We believe chocolate should be a sensory experience, not a preservative-filled block of sugar. Chocoholic brings you premium, handcrafted gourmet chocolate made by expert local artisans in Delhi. We use 100% pure cocoa butter, raw organic sugar, and zero additives.
+        </p>
+        <p>
+          We temper and pour our chocolate daily. Because we make it locally in Delhi, we don’t need preservatives. And with our <strong>2-hour lightning delivery</strong>, your chocolate arrives at your door fresh, glossy, and ready to melt.
+        </p>
+        <a href="#order-form-section" class="primary-cta">Satisfy My Cravings Now</a>
+      </div>
+      
+      <div class="comparison-card">
+        <h3 style="text-align: center; margin-bottom: 1.5rem; font-size: 1.5rem; color: var(--color-accent-gold);">Chocoholic vs. Supermarket Candy</h3>
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th style="color: var(--color-accent-gold);">Chocoholic</th>
+              <th style="color: var(--color-text-muted);">Mass Brands</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>100% Pure Cocoa Butter</td>
+              <td><span class="check">✔ Yes</span></td>
+              <td><span class="cross">✕ No (Palm/Vegetable Oil)</span></td>
+            </tr>
+            <tr>
+              <td>Artificial Preservatives</td>
+              <td><span class="check">✔ Zero (Fresh Made)</span></td>
+              <td><span class="cross">✕ Loaded (12+ Month Shelf Life)</span></td>
+            </tr>
+            <tr>
+              <td>Delivery Time</td>
+              <td><span class="check">✔ Under 2 Hours (Delhi)</span></td>
+              <td><span class="cross">✕ 3-5 Days Shipping</span></td>
+            </tr>
+            <tr>
+              <td>Antioxidants & Health</td>
+              <td><span class="check">✔ High (Raw Cocoa)</span></td>
+              <td><span class="cross">✕ Low (Mainly Refined Sugar)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="light-section" id="benefits">
+    <div class="container">
+      <h2 class="dark-title">Why Chocoholics (And Parents) Choose Us</h2>
+      
+      <div class="benefits-grid">
+        
+        <!-- Benefit 1 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">🍃</div>
+          <h3>Pure, Healthy Cocoa</h3>
+          <p>We use single-origin cocoa beans rich in natural antioxidants. No hydrogenated oils, no corn syrup, and low sugar formulations.</p>
+          <span class="benefit-outcome">✔ Kids satisfy cravings, parents get peace of mind</span>
+        </div>
+        
+        <!-- Benefit 2 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">👨‍🍳</div>
+          <h3>Made Fresh Daily</h3>
+          <p>Our chocolate doesn't sit in warehouses. It is handcrafted in small batches every single morning in our boutique Delhi kitchen.</p>
+          <span class="benefit-outcome">✔ Unmatched rich taste & melting texture</span>
+        </div>
+        
+        <!-- Benefit 3 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">⚡</div>
+          <h3>2-Hour Delivery</h3>
+          <p>Our dedicated local delivery fleet operates across Delhi & NCR, routing orders directly from our kitchen to your home.</p>
+          <span class="benefit-outcome">✔ Satisfy midnight or afternoon cravings instantly</span>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features">
+    <div class="container">
+      <h2>Crafted to Perfection</h2>
+      
+      <div class="features-grid">
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🍫</div>
+          <h3>Single-Origin Cocoa</h3>
+          <p>Sourced ethically from organic farms, ensuring deep chocolate notes.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">✨</div>
+          <h3>100% Handcrafted</h3>
+          <p>Every bar and truffle is hand-poured, hand-wrapped, and inspected for quality.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🌿</div>
+          <h3>No Preservatives</h3>
+          <p>Clean-label chocolate with no hidden chemical additives or thickeners.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🛡️</div>
+          <h3>FSSAI Certified</h3>
+          <p>Prepared under strict hygienic conditions with premium quality control.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">📦</div>
+          <h3>Eco-Cold Packaging</h3>
+          <p>Stunning, sustainable, insulated packaging that keeps chocolate cool during transit.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">🔥</div>
+          <h3>Kid & Teen Approved</h3>
+          <p>A balance of rich dark chocolate for teens and creamy milk chocolate blends for kids.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="light-section" id="why-choose-us">
+    <div class="container">
+      <h2 class="dark-title">What Sets Chocoholic Apart</h2>
+      
+      <div class="differentiators-grid">
+        
+        <div class="diff-item">
+          <span class="diff-num">01</span>
+          <div class="diff-content">
+            <h3>2-Hour Delivery Guarantee</h3>
+            <p>The only chocolatier in Delhi to deliver gourmet sweets within 120 minutes of ordering.</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">02</span>
+          <div class="diff-content">
+            <h3>True Gourmet Craftsmanship</h3>
+            <p>Hand-tempered by master chocolatiers, preserving organic textures and complex cacao notes.</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">03</span>
+          <div class="diff-content">
+            <h3>Healthier Formulations</h3>
+            <p>High-percentage dark chocolate options sweetened with coconut sugar or stevia for guilt-free snacking.</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">04</span>
+          <div class="diff-content">
+            <h3>Insulated Cold-Chain Logistics</h3>
+            <p>Arrives perfectly solid, cool, and snappy, never melted, even in Delhi's peak summer temperatures.</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">05</span>
+          <div class="diff-content">
+            <h3>Customizable Sweetness</h3>
+            <p>Choose your exact cocoa percentage (from 35% creamy milk chocolate to 90% intense dark chocolate).</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">06</span>
+          <div class="diff-content">
+            <h3>Local Delhi Boutique Kitchen</h3>
+            <p>Supporting local artisans, sourcing dairy fresh daily, and skipping the warehousing cycle.</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">07</span>
+          <div class="diff-content">
+            <h3>Perfect Gifting Presentation</h3>
+            <p>Gift boxes designed specifically to wow teenagers, kids, and chocolate connoisseurs.</p>
+          </div>
+        </div>
+        
+        <div class="diff-item">
+          <span class="diff-num">08</span>
+          <div class="diff-content">
+            <h3>No Questions Asked Speed Refund</h3>
+            <p>If it's melted or delayed past 2 hours, your order is free. No hassles, no questions asked.</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works">
+    <div class="container">
+      <h2>From Craving to Melting in 3 Steps</h2>
+      
+      <div class="steps-grid">
+        
+        <div class="step-card">
+          <span class="step-number">1</span>
+          <h3>Browse & Select</h3>
+          <p>Choose from our selection of premium truffles, dark chocolate bars, and kid-friendly assortments ranging from ₹500 to ₹5,000.</p>
+        </div>
+        
+        <div class="step-card">
+          <span class="step-number">2</span>
+          <h3>We Pack Cold</h3>
+          <p>We handpick your fresh chocolate and pack it in our thermal-insulated, gel-cooled safety boxes in our central Delhi kitchen.</p>
+        </div>
+        
+        <div class="step-card">
+          <span class="step-number">3</span>
+          <h3>2-Hour Delivery</h3>
+          <p>Our rider rushes to your address in Delhi/NCR. Unwrap, bite, and feel the rich cocoa melt instantly!</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <div class="stats-bar">
+    <div class="container stats-container">
+      <div class="stat-item">
+        <h3>12K+</h3>
+        <p>Delhi Customers Served</p>
+      </div>
+      <div class="stat-item">
+        <h3>2 Hr</h3>
+        <p>Guaranteed Delivery</p>
+      </div>
+      <div class="stat-item">
+        <h3>100%</h3>
+        <p>Chemical & Preservative Free</p>
+      </div>
+      <div class="stat-item">
+        <h3>4.9/5</h3>
+        <p>Average Rating</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+  <section class="light-section" id="testimonials">
+    <div class="container">
+      <h2 class="dark-title">Loved by Kids, Teens, and Parents Alike</h2>
+      
+      <div class="testimonials-grid">
+        
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">“The 70% dark chocolate sea-salt bar is insane. It’s way better than the imported stuff I buy from supermarket stores. Plus, it literally got to my house in Vasant Kunj in 90 minutes when I had a study cram craving!”</p>
+          </div>
+          <div>
+            <div class="testimonial-outcome-box">
+              Result Achieved: Found his perfect healthy study snack
+            </div>
+            <div class="testimonial-profile">
+              <div class="profile-initials">AM</div>
+              <div class="profile-info">
+                <h4>Aarav M.</h4>
+                <p>New Delhi (Teenager)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">“I am very careful about what my kids eat. Chocoholic’s hazelnut milk chocolate has real ingredients and less sugar. It’s become our weekend treat. No sugar crashes, just pure happy faces!”</p>
+          </div>
+          <div>
+            <div class="testimonial-outcome-box">
+              Result Achieved: Healthy treats with absolute peace of mind
+            </div>
+            <div class="testimonial-profile">
+              <div class="profile-initials">MS</div>
+              <div class="profile-info">
+                <h4>Meera Sen</h4>
+                <p>Noida (Parent of two kids)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">“Needed a last-minute birthday gift for my teenage sister. Ordered the premium chocolate assortment box at 4 PM, it arrived at 5:45 PM in beautiful cold-insulated gold packaging. She loved it!”</p>
+          </div>
+          <div>
+            <div class="testimonial-outcome-box">
+              Result Achieved: Instant, premium gifting solution
+            </div>
+            <div class="testimonial-profile">
+              <div class="profile-initials">RS</div>
+              <div class="profile-info">
+                <h4>Rohan Sharma</h4>
+                <p>Delhi (Gifting Customer)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs Accordion -->
+  <section class="light-section" id="faqs" style="border-top: 1px solid #EBE0D9;">
+    <div class="container">
+      <h2 class="dark-title">Frequently Asked Questions</h2>
+      
+      <div class="faq-max-width">
+        
+        <div class="faq-item">
+          <button class="faq-question">Is your chocolate really healthy for kids?</button>
+          <div class="faq-answer">
+            <p>Yes! We avoid high-fructose corn syrup, trans fats, and artificial preservatives. We use premium, high-cocoa butter and offer low-sugar/dark chocolate options that kids love without the typical sugar highs.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">How does the 2-hour delivery work?</button>
+          <div class="faq-answer">
+            <p>Once your order is placed, our local Delhi kitchen prepares and packs it within 15 minutes. Our hyper-local riders deliver to Delhi and NCR within 120 minutes. If we miss the deadline, your order is free.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">Do you ship outside of Delhi?</button>
+          <div class="faq-answer">
+            <p>Yes, we ship nationwide! While Delhi gets 2-hour delivery, other major cities in India receive standard express shipping (1-3 days) in insulated cold packaging.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">Is the chocolate handcrafted?</button>
+          <div class="faq-answer">
+            <p>Absolutely. Every bar is tempered, poured, and decorated by hand in small batches in our hygienic kitchen by master chocolatiers.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">What is the price range of your chocolate?</button>
+          <div class="faq-answer">
+            <p>Our premium collection ranges from ₹500 for single gourmet bars and small taster boxes up to ₹5,000 for luxury handcrafted wooden hampers.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">Do you offer vegan or dairy-free options?</button>
+          <div class="faq-answer">
+            <p>Yes, our dark chocolate range (60% to 90% cocoa) is completely vegan, dairy-free, and gluten-free.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">How do you keep the chocolate from melting during delivery?</button>
+          <div class="faq-answer">
+            <p>We use custom thermal-insulated bags packed with reusable food-grade ice gel packs. Even in Delhi’s 45°C summer, your chocolate arrives crisp and cool.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">What offers are currently active?</button>
+          <div class="faq-answer">
+            <p>We have active offers including 50% off on your first order, Buy 1 Get 1 Free on select truffles, and Free Shipping on all orders above ₹1,000.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">Can I customize a box for a teenager's birthday?</button>
+          <div class="faq-answer">
+            <p>Yes, we have custom gift boxes where you can select the chocolates and add a handwritten personalized card at checkout.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">Where are you located in Delhi?</button>
+          <div class="faq-answer">
+            <p>Our main boutique kitchen is centrally located in Connaught Place, New Delhi, allowing us to quickly distribute to all zones of Delhi and NCR.</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Risk Reversal (Guarantees) -->
+  <section id="guarantee">
+    <div class="container">
+      <div class="guarantee-box">
+        <div class="guarantee-badge-large">🛡️</div>
+        <h3>Our No-Melt, No-Wait Double Guarantee</h3>
+        <p>
+          We are so confident in our handcrafting process and local courier speed that we back every single purchase with our dual risk reversal guarantee:
+        </p>
+        <p>
+          <strong>1. The 2-Hour Speed Promise:</strong> If your delivery rider arrives later than 120 minutes from your checkout timestamp, your order is 100% free.<br>
+          <strong>2. The No-Melt Guarantee:</strong> If your chocolates arrive soft, deformed, or melted, we will instantly send a fresh replacement or issue a full refund.
+        </p>
+        
+        <div class="guarantee-support">
+          <span>📞 Hotline Support: <a href="tel:0938020387" style="color: var(--color-accent-gold); font-weight: 700;">0938020387</a></span>
+          <span>💬 WhatsApp Orders: <a href="https://wa.me/91938020387" target="_blank" style="color: #25D366; font-weight: 700;">Chat Now</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container final-cta-content">
+      <h2>Unwrap Pure Joy Today!</h2>
+      <p>
+        Don't settle for stale supermarket chocolate. Treat your family to fresh, healthy, handcrafted goodness. The 50% discount and free delivery offers expire tonight!
+      </p>
+      <a href="#hero" class="primary-cta">Claim My 50% Discount & Buy Now</a>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-about">
+          <h3>Choco<span>holic</span></h3>
+          <p style="font-size: 0.85rem; margin-top: 0.5rem; line-height: 1.5;">
+            Delhi's premier handcrafted chocolate brand. Baking, tempering, and hand-pouring gourmet chocolate selections daily for delivery within 2 hours across Delhi & NCR.
+          </p>
+          <p style="font-size: 0.75rem; margin-top: 1rem; color: var(--color-accent-gold);">
+            FSSAI License No: 13322001000456 (Mock License)
+          </p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Menu Links</h4>
+          <ul>
+            <li><a href="#hero">Order Chocolates</a></li>
+            <li><a href="#problem">The Problem</a></li>
+            <li><a href="#solution">Our Solution</a></li>
+            <li><a href="#benefits">Why Choose Us</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h4>Delhi Kitchen Info</h4>
+          <p>📍 Central Boutique Kitchen, Connaught Place, New Delhi, 110001</p>
+          <p>📞 Phone: 0938020387</p>
+          <p>✉ Email: orders@chocoholic.in</p>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Chocoholic India. All rights reserved.</p>
+        <p>Designed for maximum Google Search Ads conversions.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Widget -->
+  <a href="https://wa.me/91938020387" class="whatsapp-float" target="_blank" aria-label="Order chocolate on WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 2px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+  </a>
+
+  <!-- Mobile Sticky Footer CTA -->
+  <div class="mobile-sticky-cta">
+    <button onclick="window.location.href='#hero'" class="mobile-sticky-cta-btn">Buy Now (Save 50%)</button>
+  </div>
+
+  <!-- Exit-Intent Popup Modal -->
+  <div class="exit-modal" id="exit-modal">
+    <div class="exit-modal-content">
+      <button class="exit-modal-close" id="close-exit-modal">&times;</button>
+      <span class="exit-badge">Wait! Don't Leave Hungry</span>
+      <h3>Get 50% Off + Free Shipping</h3>
+      <p>Enter your details below to lock in your special 50% first-time customer discount and get free delivery on any order today!</p>
+      
+      <form id="exit-intent-form">
+        <div class="form-group">
+          <input type="tel" placeholder="Enter Mobile Number" pattern="[0-9]{10}" required style="text-align: center; border-radius: 30px;">
+        </div>
+        <button type="submit" class="form-submit-btn" style="border-radius: 30px;">Claim My 50% Discount</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
